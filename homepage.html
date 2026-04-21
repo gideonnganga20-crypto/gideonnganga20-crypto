@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Blog Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f4f7fb;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .top-nav {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .top-nav a {
+            display: inline-block;
+            margin: 0 8px 12px;
+            padding: 10px 18px;
+            background: #4a90e2;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .number-grid {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        .number-block {
+            width: 80px;
+            height: 80px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        .number-block:hover {
+            transform: translateY(-6px);
+            opacity: 0.9;
+        }
+        .block-1 { background: #ff6b6b; }
+        .block-2 { background: #4a90e2; }
+        .block-3 { background: #2ecc71; }
+        .block-4 { background: #f5a623; }
+        .destination-section {
+            max-width: 700px;
+            margin: auto;
+            background: #fff;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+        }
+        .destination-section h2 {
+            color: #1f3a5a;
+            margin-top: 0;
+        }
+        .destination-section h3 {
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+        ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 12px;
+        }
+        ul {
+            margin-top: 8px;
+            padding-left: 20px;
+            color: #555;
+        }
+        ul li {
+            margin-bottom: 8px;
+        }
+        .section-group {
+            margin-bottom: 36px;
+            border-left: 4px solid #4a90e2;
+            padding-left: 16px;
+        }
+        .section-group:nth-child(2) { border-color: #f5a623; }
+        .section-group:nth-child(3) { border-color: #2ecc71; }
+        .section-group:nth-child(4) { border-color: #ff6b6b; }
+        .footer-note {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+        .city-link {
+            color: #4a90e2;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+        .city-link:hover {
+            color: #2563eb;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Travel Blog</h1>
+    <div class="top-nav">
+        <a href="cityinfo.html">City Information</a>
+        <a href="travelstories.html">Travel Attractions</a>
+    </div>
+    <div class="number-grid">
+        <a class="number-block block-1" href="#group-1">1</a>
+        <a class="number-block block-2" href="#group-2">2</a>
+        <a class="number-block block-3" href="#group-3">3</a>
+        <a class="number-block block-4" href="#group-4">4</a>
+    </div>
+
+    <div class="destination-section" id="group-1">
+        <h2>Destination 1: Europe</h2>
+        <div class="section-group">
+            <h3>France</h3>
+            <ul>
+                <li><a href="cityinfo.html#paris" class="city-link">Paris</a></li>
+                <li><a href="cityinfo.html#nice" class="city-link">Nice</a></li>
+                <li><a href="cityinfo.html#marseille" class="city-link">Marseille</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Italy</h3>
+            <ul>
+                <li><a href="cityinfo.html#rome" class="city-link">Rome</a></li>
+                <li><a href="cityinfo.html#florence" class="city-link">Florence</a></li>
+                <li><a href="cityinfo.html#venice" class="city-link">Venice</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Greece</h3>
+            <ul>
+                <li><a href="cityinfo.html#athens" class="city-link">Athens</a></li>
+                <li><a href="cityinfo.html#thessaloniki" class="city-link">Thessaloniki</a></li>
+                <li><a href="cityinfo.html#santorini" class="city-link">Santorini</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="destination-section" id="group-2">
+        <h2>Destination 2: Asia</h2>
+        <div class="section-group">
+            <h3>Japan</h3>
+            <ul>
+                <li><a href="cityinfo.html#tokyo" class="city-link">Tokyo</a></li>
+                <li><a href="cityinfo.html#kyoto" class="city-link">Kyoto</a></li>
+                <li><a href="cityinfo.html#osaka" class="city-link">Osaka</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>China</h3>
+            <ul>
+                <li><a href="cityinfo.html#beijing" class="city-link">Beijing</a></li>
+                <li><a href="cityinfo.html#shanghai" class="city-link">Shanghai</a></li>
+                <li><a href="cityinfo.html#xian" class="city-link">Xi'an</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>India</h3>
+            <ul>
+                <li><a href="cityinfo.html#newdelhi" class="city-link">New Delhi</a></li>
+                <li><a href="cityinfo.html#mumbai" class="city-link">Mumbai</a></li>
+                <li><a href="cityinfo.html#jaipur" class="city-link">Jaipur</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="destination-section" id="group-3">
+        <h2>Destination 3: America</h2>
+        <div class="section-group">
+            <h3>USA</h3>
+            <ul>
+                <li><a href="cityinfo.html#newyorkcity" class="city-link">New York City</a></li>
+                <li><a href="cityinfo.html#losangeles" class="city-link">Los Angeles</a></li>
+                <li><a href="cityinfo.html#chicago" class="city-link">Chicago</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Brazil</h3>
+            <ul>
+                <li><a href="cityinfo.html#riodejaneiro" class="city-link">Rio de Janeiro</a></li>
+                <li><a href="cityinfo.html#saopaulo" class="city-link">São Paulo</a></li>
+                <li><a href="cityinfo.html#salvador" class="city-link">Salvador</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Canada</h3>
+            <ul>
+                <li><a href="cityinfo.html#toronto" class="city-link">Toronto</a></li>
+                <li><a href="cityinfo.html#vancouver" class="city-link">Vancouver</a></li>
+                <li><a href="cityinfo.html#montreal" class="city-link">Montreal</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="destination-section" id="group-4">
+        <h2>Destination 4: Africa</h2>
+        <div class="section-group">
+            <h3>South Africa</h3>
+            <ul>
+                <li><a href="cityinfo.html#capetown" class="city-link">Cape Town</a></li>
+                <li><a href="cityinfo.html#johannesburg" class="city-link">Johannesburg</a></li>
+                <li><a href="cityinfo.html#durban" class="city-link">Durban</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Egypt</h3>
+            <ul>
+                <li><a href="cityinfo.html#cairo" class="city-link">Cairo</a></li>
+                <li><a href="cityinfo.html#luxor" class="city-link">Luxor</a></li>
+                <li><a href="cityinfo.html#sharmelsheikh" class="city-link">Sharm El Sheikh</a></li>
+            </ul>
+        </div>
+        <div class="section-group">
+            <h3>Morocco</h3>
+            <ul>
+                <li><a href="cityinfo.html#marrakech" class="city-link">Marrakech</a></li>
+                <li><a href="cityinfo.html#casablanca" class="city-link">Casablanca</a></li>
+                <li><a href="cityinfo.html#fez" class="city-link">Fez</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <p class="footer-note">Click any city name to go to the City Information page, or use the top links to view attractions or city details directly.</p>
+</body>
+</html>
