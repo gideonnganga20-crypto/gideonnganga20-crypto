@@ -1,4 +1,4 @@
-## Hi there 👋
+## Travel Blog
 
 <!--
 **gideonnganga20-crypto/gideonnganga20-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
